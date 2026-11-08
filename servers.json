@@ -70,11 +70,18 @@
     "largeImageText": "Arabica X RedDiamond RolePlay"
   },
   {
-    "name": "SH RolePlay",
-    "ip": "51.195.124.233",
-    "port": 7782,
+    "name": "SH CITY RolePlay",
+    "ip": "151.241.103.4",
+    "port": 7777,
     "largeImageKey": "sh-roleplay",
-    "largeImageText": "SH RolePlay"
+    "largeImageText": "SH CITY RolePlay"
+  },
+    {
+    "name": "Outlaw RolePlay",
+    "ip": "31.56.25.232",
+    "port": 7777,
+    "largeImageKey": "outlaw-roleplay",
+    "largeImageText": "Outlaw RolePlay"
   },
   {
     "name": "Rolex RolePlay",
@@ -106,7 +113,7 @@
   },
     {
     "name": "Lions PVP",
-    "ip": " 193.203.238.136",
+    "ip": "193.203.238.136",
     "port": 7000,
     "largeImageKey": "lions-pvp",
     "largeImageText": "Lions PVP"
