@@ -6,6 +6,13 @@
     "largeImageKey": "arcade-pvp",
     "largeImageText": "ARCADE PVP"
   },
+    {
+    "name": "Alpha Roleplay",
+    "ip": "94.23.168.153",
+    "port": 2367,
+    "largeImageKey": "alpha-roleplay",
+    "largeImageText": "Alpha Roleplay"
+  },
   {
     "name": "STT - War em Las Vegas",
     "ip": "135.148.159.205",
